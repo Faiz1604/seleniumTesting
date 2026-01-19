@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-19T10:15:49 UTC" name="Default suite" finished-at="2026-01-19T10:15:57 UTC" duration-ms="8166">
+    <groups>
+    </groups>
+    <test started-at="2026-01-19T10:15:49 UTC" name="Default test" finished-at="2026-01-19T10:15:57 UTC" duration-ms="8166">
+      <class name="com.selenium.rediff.ApplicationTest">
+        <test-method signature="clickOnButtonTest(java.lang.String)[pri:0, instance:com.selenium.rediff.ApplicationTest@4d14b6c2]" started-at="2026-01-19T10:15:49 UTC" name="clickOnButtonTest" data-provider="urlVerification" finished-at="2026-01-19T10:15:57 UTC" duration-ms="8019" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://register.rediff.com/register/register.php?FormName=user_details]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickOnButtonTest -->
+      </class> <!-- com.selenium.rediff.ApplicationTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
